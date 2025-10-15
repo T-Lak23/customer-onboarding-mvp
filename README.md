@@ -131,7 +131,7 @@ customer-onboarding-mvp/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/customer-onboarding-mvp.git
+git clone https://github.com/T-Lak23/customer-onboarding-mvp.git
 cd customer-onboarding-mvp
 
 ```
